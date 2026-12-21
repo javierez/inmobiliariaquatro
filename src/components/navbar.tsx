@@ -93,6 +93,9 @@ interface NavbarProps {
   navStyle?: "standard" | "simple";
   /** Invert the logo colors on light (scrolled/opaque) backgrounds — for white logos. */
   logoInvertOnLight?: boolean;
+  /** El logo con sus colores también sobre la foto de la portada, sin pasarlo a
+   *  blanco. Quatro, 17-dic-2026 (#3420): «esos colores nos representan». */
+  logoEnColor?: boolean;
   /** Venta/Alquiler render as direct links (no property-type mega-menu). */
   directListingLinks?: boolean;
   /**
@@ -226,6 +229,7 @@ export default function Navbar({
   logoSize = "standard",
   navStyle = "standard",
   logoInvertOnLight = false,
+  logoEnColor = false,
   directListingLinks = false,
   propertyTypes,
   referenceSearch = true,
@@ -712,7 +716,13 @@ export default function Navbar({
                 fill
                 className={cn(
                   "object-contain transition-[filter] duration-300",
-                  isOpaque ? (logoInvertOnLight ? "invert" : "") : "brightness-0 invert",
+                  isOpaque
+                    ? logoInvertOnLight
+                      ? "invert"
+                      : ""
+                    : logoEnColor
+                      ? ""
+                      : "brightness-0 invert",
                 )}
                 priority
               />

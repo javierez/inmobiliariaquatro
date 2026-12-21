@@ -255,6 +255,7 @@ export default async function RootLayout({
               logoSize={features.logoSize}
               navStyle={features.navStyle}
               logoInvertOnLight={features.logoInvertOnLight === true}
+              logoEnColor={features.logoEnColor === true}
               directListingLinks={features.navDirectLinks === true}
               propertyTypes={features.navPropertyTypes}
               referenceSearch={features.referenceSearch !== false}

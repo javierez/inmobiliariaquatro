@@ -139,7 +139,7 @@ export function HeroV3({
             {slide.title}
           </h1>
           {slide.subtitle && (
-            <p className="mt-8 max-w-sm text-[clamp(20px,2.2vw,32px)] font-normal leading-tight sm:mt-11">
+            <p className="mt-8 max-w-2xl text-[clamp(20px,2.2vw,32px)] font-normal leading-tight sm:mt-11">
               {slide.subtitle}
             </p>
           )}

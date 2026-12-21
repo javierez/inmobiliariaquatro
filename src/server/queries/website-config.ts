@@ -331,6 +331,8 @@ export type FeaturesProps = {
   logoSize?: "standard" | "medium" | "large" | "xlarge";
   /** Invert the logo colors on light backgrounds (navbar when scrolled) — for white logos. */
   logoInvertOnLight?: boolean;
+  /** El logo con sus colores también sobre la portada, nunca en blanco (#3420). */
+  logoEnColor?: boolean;
   /** Darkness of the overlay over the hero background (0–1). Default 0.35. */
   heroOverlayOpacity?: number;
   /**
